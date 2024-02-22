@@ -2,7 +2,7 @@
 API ini memberikanakses ke data XYZ melalui HTTP
 
 ## Endpoint API
-** GET /data**: Mendapatkan data tertentu.
+**GET /data**: Mendapatkan data tertentu.
 **POST /data**: Menambahkan data baru.
 
 ## Parameter dan request payload
